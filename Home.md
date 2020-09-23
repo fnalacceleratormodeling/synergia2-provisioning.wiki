@@ -8,3 +8,4 @@ chmod u+x clone-build-install.sh
 ```
 
 Please read the top of the script, to help you determine what if anything might need adjusting for your platform.
+In particular, on Fedora systems, one needs to un-comment the loading of the MPI module.
